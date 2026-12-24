@@ -1,5 +1,17 @@
 # Changelog
 
+## 1.1.0 - 2026-12-24
+
+### Features
+- Secondary accent colour split into two mutually exclusive schemes: GOLD and BLUSH
+- New button styles and colour schemes for both variants, with light and dark preview pages updated
+
+### Documentation
+- Design docs now state WCAG AA compliance; BLUSH + Peach becomes the default secondary accent, GOLD demoted to an alternative
+
+### Fixes
+- Skill name now carries the `-skill` suffix to avoid clashing with a same-named skill
+
 ## 1.0.0 - 2026-06-28
 
 ### Features
